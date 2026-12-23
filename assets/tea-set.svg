@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <defs><linearGradient id="g" y2="1"><stop stop-color="#e7f1cf"/><stop offset="1" stop-color="#bfd5a3"/></linearGradient></defs>
+  <rect width="640" height="440" rx="36" fill="#f6f7e9"/>
+  <circle cx="500" cy="95" r="55" fill="#f3d28a"/><path d="M91 343q55-100 117 0" fill="#d9e9c5"/>
+  <path d="M168 150h286l-24 195H192z" fill="#fffaf0" stroke="#8da879" stroke-width="8"/>
+  <path d="M206 179h210v131H206z" fill="url(#g)"/>
+  <path d="M283 235q36-73 72 0q-36 56-72 0" fill="#e69d76"/>
+  <path d="M320 231q-19-37-43-32M323 227q13-40 43-42" fill="none" stroke="#788c66" stroke-width="7" stroke-linecap="round"/>
+  <text x="310" y="384" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#586b4b">FLOWER TEA</text>
+</svg>

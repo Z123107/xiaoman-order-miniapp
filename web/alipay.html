@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小满商店 · 支付宝商城</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/web/shop.css">
+</head>
+<body>
+  <header class="topbar"><a href="/">小满商店</a><span>支付宝 H5 商城</span></header>
+  <main class="store-layout">
+    <section class="hero"><span class="eyebrow">XIAOMAN MARKET</span><h1>支付宝商城</h1><p>选好商品后前往支付宝收银台，支付结果由平台回调确认。</p></section>
+    <section id="loginPanel" class="panel hidden"><h2>登录后继续</h2><p class="muted">为安全查看订单与填写收货地址，请使用支付宝账号授权登录。</p><button id="alipayLogin" class="button">支付宝授权登录</button></section>
+    <section id="shopPanel" class="hidden"><h2>精选商品</h2><div id="products" class="catalog"></div></section>
+    <section id="cartPanel" class="panel hidden"><h2>购物车</h2><div id="cart"></div><button id="payButton" class="button">支付宝付款</button></section>
+    <section id="addressPanel" class="panel hidden"><h2>填写收货地址</h2><p class="muted">支付确认完成，请留下收货信息。</p>
+      <form id="addressForm" class="form-grid">
+        <input name="recipient" placeholder="收货人" required maxlength="80">
+        <input name="phone" placeholder="手机号" required inputmode="tel" pattern="1[0-9]{10}">
+        <input name="province" placeholder="省 / 直辖市" required>
+        <input name="city" placeholder="市" required>
+        <input name="district" placeholder="区 / 县" required>
+        <textarea name="detail" placeholder="街道、门牌号等详细地址" required maxlength="120"></textarea>
+        <button class="button" type="submit">提交地址</button>
+      </form>
+    </section>
+    <p id="notice" class="notice" role="status"></p>
+  </main>
+  <script src="/web/alipay.js"></script>
+</body>
+</html>

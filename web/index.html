@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3eb">
+  <title>小满商店 · 把日常过得有滋有味</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/web/shop.css">
+</head>
+<body class="storefront">
+  <header class="store-header">
+    <a class="store-brand" href="/"><span class="brand-mark">小</span><span>小满商店<small>把日常过得有滋有味</small></span></a>
+    <nav><a href="#products">逛逛好物</a><a href="/admin/">商家管理</a><button id="openCart" class="header-cart">购物袋 <span id="headerCartCount">0</span></button></nav>
+  </header>
+
+  <main class="store-main">
+    <section class="shop-hero">
+      <div class="hero-copy">
+        <span class="eyebrow">XIAOMAN MARKET · 精选好物</span>
+        <h1>好东西，<br><em>值得慢慢挑。</em></h1>
+        <p>从日常零食到贴心小礼，把喜欢的东西带回家。</p>
+        <a class="hero-link" href="#products">发现本周好物 <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun-disc"></div>
+        <img src="/assets/snack-box.svg" alt="">
+        <div class="hero-sticker">本周<br>精选</div>
+        <span class="hero-sparkle sparkle-one">✳</span>
+        <span class="hero-sparkle sparkle-two">✦</span>
+      </div>
+      <div class="hero-foot"><span>小批量挑选 · 简单好生活</span><span>01 — 04　当季精选</span></div>
+    </section>
+
+    <section id="products" class="shop-content">
+      <div class="product-section">
+        <div class="section-heading">
+          <div><span class="eyebrow">CURATED FOR YOU</span><h2>本周好物</h2></div>
+          <p>认真挑选的日常小确幸</p>
+        </div>
+        <div id="productGrid" class="store-product-grid">
+          <div class="store-loading">正在为你准备好物…</div>
+        </div>
+        <p id="storeMessage" class="store-message" role="status"></p>
+      </div>
+
+      <aside class="cart-aside">
+        <div class="cart-aside-top"><span class="eyebrow">YOUR BAG</span><span id="asideCartCount">0 件</span></div>
+        <h2>购物袋</h2>
+        <div id="cartItems" class="cart-items"><p class="cart-empty">还没有选中商品<br>挑件喜欢的放进来吧。</p></div>
+        <div class="cart-aside-bottom">
+          <div class="subtotal-line"><span>商品合计</span><strong>¥<span id="cartTotal">0.00</span></strong></div>
+          <p>运费将在结算时显示</p>
+          <button id="checkoutButton" class="checkout-button" disabled>前往结算 <span>→</span></button>
+          <small class="preview-caption">当前为商城预览 · 暂不收款</small>
+        </div>
+      </aside>
+    </section>
+
+    <section class="shop-values">
+      <div><span>01</span><strong>用心挑选</strong><small>品质与日常都刚刚好</small></div>
+      <div><span>02</span><strong>价格清晰</strong><small>规格与金额一目了然</small></div>
+      <div><span>03</span><strong>安心下单</strong><small>支付接入后开放正式订单</small></div>
+    </section>
+  </main>
+
+  <footer class="store-footer"><a class="store-brand" href="/">小满商店</a><span>把日常过得有滋有味。</span><a href="/admin/">商家管理 →</a></footer>
+
+  <div id="cartBackdrop" class="store-backdrop"></div>
+  <aside id="mobileCart" class="mobile-cart" aria-label="购物袋">
+    <div class="mobile-cart-head"><strong>购物袋</strong><button id="closeCart" aria-label="关闭购物袋">×</button></div>
+    <div id="mobileCartItems" class="cart-items"></div>
+    <div class="cart-aside-bottom">
+      <div class="subtotal-line"><span>商品合计</span><strong>¥<span id="mobileCartTotal">0.00</span></strong></div>
+      <p>运费将在结算时显示</p>
+      <button id="mobileCheckout" class="checkout-button" disabled>前往结算 <span>→</span></button>
+      <small class="preview-caption">当前为商城预览 · 暂不收款</small>
+    </div>
+  </aside>
+
+  <div id="checkoutModal" class="checkout-modal" aria-hidden="true">
+    <div class="checkout-scrim"></div>
+    <section class="checkout-sheet" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button id="closeCheckout" class="checkout-close" aria-label="关闭">×</button>
+      <span class="eyebrow">ORDER PREVIEW</span>
+      <h2 id="checkoutTitle">结算预览</h2>
+      <p class="checkout-note">这是商城界面预览，不会收款或生成真实订单。</p>
+      <div id="checkoutLines" class="checkout-lines"></div>
+      <div class="checkout-total"><span>商品合计</span><strong>¥<span id="checkoutTotal">0.00</span></strong></div>
+      <div class="address-preview">
+        <strong>收货地址</strong>
+        <p>支付确认后填写收货地址</p>
+      </div>
+      <div class="payment-preview">
+        <strong>支付方式</strong>
+        <div><button disabled>微信支付 <small>暂未接入</small></button><button disabled>支付宝 <small>暂未接入</small></button></div>
+      </div>
+      <button id="previewDone" class="checkout-button">知道了，继续逛逛</button>
+    </section>
+  </div>
+  <script src="/web/storefront.js"></script>
+</body>
+</html>

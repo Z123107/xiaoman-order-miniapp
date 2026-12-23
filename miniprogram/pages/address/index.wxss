@@ -1,0 +1,9 @@
+.page { padding: 34rpx 30rpx; }
+.title { font-size: 40rpx; font-weight: 700; }
+.notice { margin: 14rpx 0 28rpx; color: #8b8176; font-size: 25rpx; }
+.form-title { margin: 28rpx 0 16rpx; font-size: 30rpx; font-weight: 650; }
+.form { overflow: hidden; border-radius: 20rpx; background: #fffdfa; }
+.form input,.form textarea { box-sizing: border-box; width: 100%; min-height: 92rpx; padding: 24rpx; border-bottom: 1rpx solid #f0e9df; font-size: 27rpx; }
+.form textarea { min-height: 160rpx; }
+.submit { margin-top: 34rpx; line-height: 88rpx; }
+.submitted { margin-top: 28rpx; padding: 28rpx; border-radius: 18rpx; background: #e8f0df; color: #536a45; font-size: 27rpx; line-height: 1.6; }

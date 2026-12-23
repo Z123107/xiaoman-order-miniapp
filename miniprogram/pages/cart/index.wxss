@@ -1,0 +1,17 @@
+.page { padding: 32rpx 28rpx 180rpx; }
+.title { margin: 8rpx 0 30rpx; font-size: 40rpx; font-weight: 700; }
+.empty { padding: 160rpx 0; color: #90877c; font-size: 28rpx; text-align: center; }
+.last-order { margin: 0 0 22rpx; background: #efe7db; color: #665748; font-size: 24rpx; }
+.cart-row { display: flex; gap: 20rpx; margin-bottom: 18rpx; padding: 20rpx; border-radius: 20rpx; background: #fffdfa; }
+.thumb { width: 150rpx; height: 150rpx; border-radius: 14rpx; background: #f1e7d8; }
+.details { flex: 1; min-width: 0; }
+.name { display: block; font-size: 28rpx; font-weight: 650; }
+.spec { display: block; margin-top: 8rpx; color: #90877c; font-size: 23rpx; }
+.row-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 26rpx; }
+.price { color: #a85e3d; font-size: 28rpx; font-weight: 700; }
+.quantity { display: flex; align-items: center; gap: 24rpx; color: #4a433a; font-size: 26rpx; }
+.quantity text:first-child,.quantity text:last-child { display: grid; width: 46rpx; height: 46rpx; place-items: center; border-radius: 50%; background: #f4eee5; }
+.checkout { position: fixed; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: space-between; padding: 22rpx 28rpx calc(22rpx + env(safe-area-inset-bottom)); border-top: 1rpx solid #eee8df; background: rgba(255,253,249,.97); }
+.label { display: block; color: #8d8377; font-size: 21rpx; }
+.total { color: #a85e3d; font-size: 36rpx; font-weight: 700; }
+.checkout button { margin: 0; padding: 0 34rpx; line-height: 78rpx; }

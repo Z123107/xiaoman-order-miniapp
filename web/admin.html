@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小满商店 · 商品管理</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/web/shop.css">
+</head>
+<body>
+  <header class="topbar"><a href="/">小满商店</a><span>商家商品管理</span></header>
+  <main class="admin-layout">
+    <section class="panel">
+      <h1>商品管理</h1>
+      <p class="muted">设置商品图片、规格和价格；保存后买家端即时更新。</p>
+      <label>商家管理令牌<input id="adminToken" type="password" autocomplete="current-password" placeholder="输入 server/.env 中的 MERCHANT_ADMIN_TOKEN"></label>
+      <button id="loadProducts" class="button secondary">载入商品</button>
+      <label>编辑已有商品<select id="productSelect"><option value="">新建商品</option></select></label>
+      <form id="productForm">
+        <label>商品名称<input id="name" required maxlength="80"></label>
+        <label>商品描述<textarea id="description" maxlength="500" rows="3"></textarea></label>
+        <label>商品图片<input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
+        <img id="imagePreview" class="preview" alt="商品图片预览" hidden>
+        <div class="field-label">商品规格</div>
+        <div id="specs"></div>
+        <button id="addSpec" type="button" class="button secondary">＋ 添加规格</button>
+        <label class="checkbox"><input id="active" type="checkbox" checked> 上架销售</label>
+        <button class="button" type="submit">保存商品</button>
+        <button id="archiveProduct" type="button" class="button danger" hidden>下架商品</button>
+      </form>
+      <p id="message" role="status" class="message"></p>
+    </section>
+    <section class="panel catalog-panel">
+      <h2>当前商品</h2>
+      <div id="catalog" class="catalog"></div>
+      <h2 class="orders-heading">买家订单</h2>
+      <button id="loadOrders" class="button secondary">刷新订单</button>
+      <div id="orders" class="orders-list"></div>
+    </section>
+  </main>
+  <script src="/web/admin.js"></script>
+</body>
+</html>

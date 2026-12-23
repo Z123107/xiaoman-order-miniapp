@@ -1,0 +1,18 @@
+{
+  "description": "小满商店微信小程序",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "libVersion": "3.4.0",
+  "appid": "touristappid",
+  "projectname": "xiaoman-order-miniapp",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "compileWorklet": false,
+    "ignoreUploadUnusedFiles": true
+  },
+  "condition": {}
+}

@@ -1,0 +1,24 @@
+<view class="page">
+  <view class="title">购物车</view>
+  <button wx:if="{{lastOrderId}}" class="last-order" bindtap="viewLastOrder">查看最近一笔订单</button>
+  <view wx:if="{{!items.length}}" class="empty">购物车还是空的，去逛逛吧。</view>
+  <view wx:for="{{items}}" wx:key="key" class="cart-row">
+    <image class="thumb" src="{{apiBase}}{{item.image}}" mode="aspectFill" />
+    <view class="details">
+      <text class="name">{{item.productName}}</text>
+      <text class="spec">{{item.specName}}</text>
+      <view class="row-bottom">
+        <text class="price">¥{{item.unitPrice}}</text>
+        <view class="quantity">
+          <text data-index="{{index}}" data-delta="-1" bindtap="changeQuantity">−</text>
+          <text>{{item.quantity}}</text>
+          <text data-index="{{index}}" data-delta="1" bindtap="changeQuantity">＋</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view wx:if="{{items.length}}" class="checkout">
+    <view><text class="label">合计</text><text class="total">¥{{total}}</text></view>
+    <button class="primary-button" loading="{{paying}}" disabled="{{paying}}" bindtap="checkout">微信支付下单</button>
+  </view>
+</view>

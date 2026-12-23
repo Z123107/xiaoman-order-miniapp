@@ -1,0 +1,27 @@
+<view class="page">
+  <view class="hero">
+    <text class="eyebrow">XIAOMAN MARKET</text>
+    <text class="headline">把日常过得\n有滋有味</text>
+    <text class="intro">好物慢慢挑，喜欢就带回家。</text>
+  </view>
+  <view class="section-title">
+    <text>本周好物</text>
+    <text class="sub">严选上新 · 价格透明</text>
+  </view>
+  <view wx:if="{{loading}}" class="loading">正在加载商品…</view>
+  <view wx:if="{{error}}" class="error">{{error}}</view>
+  <view class="product-list">
+    <view wx:for="{{products}}" wx:key="id" class="product-card">
+      <image class="product-image" src="{{item.image}}" mode="aspectFill" />
+      <view class="product-info">
+        <text class="product-name">{{item.name}}</text>
+        <text class="product-desc">{{item.description}}</text>
+        <view class="product-bottom">
+          <view class="price">¥{{item.specs[0].price}}<text> 起</text></view>
+          <button class="add-button" data-index="{{index}}" bindtap="chooseSpec">选规格</button>
+        </view>
+      </view>
+    </view>
+  </view>
+  <view class="safe-note">下单后在线付款 · 支付确认后填写收货地址</view>
+</view>

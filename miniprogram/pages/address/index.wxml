@@ -1,0 +1,17 @@
+<view class="page">
+  <view class="title">订单状态</view>
+  <view class="notice">{{statusMessage}}</view>
+  <view wx:if="{{canSubmit}}" class="address-section">
+    <view class="form-title">填写收货地址</view>
+    <view class="form">
+    <input placeholder="收货人姓名" value="{{form.recipient}}" data-field="recipient" bindinput="onInput" />
+    <input placeholder="手机号码" type="number" maxlength="11" value="{{form.phone}}" data-field="phone" bindinput="onInput" />
+    <input placeholder="省 / 直辖市" value="{{form.province}}" data-field="province" bindinput="onInput" />
+    <input placeholder="市" value="{{form.city}}" data-field="city" bindinput="onInput" />
+    <input placeholder="区 / 县" value="{{form.district}}" data-field="district" bindinput="onInput" />
+    <textarea placeholder="街道、门牌号等详细地址" maxlength="120" value="{{form.detail}}" data-field="detail" bindinput="onInput" />
+    </view>
+    <button class="primary-button submit" bindtap="submit">提交收货地址</button>
+  </view>
+  <view wx:if="{{addressSubmitted}}" class="submitted">收货地址已提交，商家将按此信息安排发货。</view>
+</view>

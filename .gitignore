@@ -1,0 +1,7 @@
+server/.env
+server/data/products.json
+server/data/orders.json
+server/data/sessions.json
+server/data/uploads/
+*.pem
+*.key
